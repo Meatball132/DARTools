@@ -35,7 +35,7 @@ def main():
             path = os.path.join(root, file)
             
             file_path = path.replace("\\", "/").replace(f"{input_dir}/", "")
-            file_offset += file_size # calculates based on last filesize value
+            file_offset += file_size # calculated based on last filesize value
             file_offset = (file_offset + 31) & ~31 # align to 32 bytes
             file_size = os.path.getsize(path)
             
